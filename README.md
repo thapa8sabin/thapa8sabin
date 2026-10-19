@@ -9,7 +9,7 @@
 - **Phone**: +977-9748263456
 - **Email**: thapasabin8@gmail.com
 - **LinkedIn**: [linkedin.com/in/sabin-thapa](https://www.linkedin.com/in/sabin-thapa)
-- **Portfolio**: [sabin-portfolio-eight.vercel.app](https://sabin-portfolio-eight.vercel.app/)
+- **Portfolio**: [https://sabin-thapa-three.vercel.app/](https://sabin-thapa-three.vercel.app/)
 
 ## 👨‍💼 Professional Summary
 
