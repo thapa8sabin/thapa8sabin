@@ -40,7 +40,7 @@ Passionate about innovative problem-solving in dynamic environments, with a stro
 ### Senior Software Engineer
 
 **Anchorpoints** | Kathamaha, Nepal  
-_February 2026 - Present_ (3 months)
+_February 2026 - July 2026_ (6 months)
 
 Leading the development and maintenance of critical software systems with a focus on scalability and performance. Key responsibilities include:
 
